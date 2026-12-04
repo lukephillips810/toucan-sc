@@ -33,8 +33,36 @@ Dashed edges describe the broader research framework. Solid edges describe the i
 
 The numeric engine uses addressed random draws keyed by seed, pair and round. Changing one control therefore does not shift an entire sequential random stream. Paired agents share priors and graph structure; the enhanced arm receives an intervention scaled by trust. Risk and execution thresholds do not enter the belief update itself.
 
-## Persistence and trust boundaries
+## An experiment as a reproducible record
+
+Consider an analyst studying a probability question under two information conditions. The experiment starts with a question, seed, initial belief distribution, network assumptions and intervention strength. The engine constructs matched pairs, then applies the evidence change to the enhanced arm while preserving the shared stochastic conditions. Each round records the state used by replay and agent inspection. The analyst can therefore trace a population-level difference back to individual trajectories and the configured intervention.
+
+The same workspace can display a public market observation, but that observation remains a separately attributed record with its own timestamp and availability state. A hypothetical position belongs to another record again: its journal, entry, marks and accounting rules. This division makes the system useful for research without collapsing three different claims—simulated belief, observed market state and hypothetical performance—into a single number.
+
+| Boundary | Contract | Failure response |
+|---|---|---|
+| Controls → engine | Bounded manifest and deterministic seed | Reject or sanitize invalid controls before a run |
+| Engine → workspace | Recorded rounds and agent identities | Replay the record rather than resample behavior |
+| Provider → workspace | Attributed observation and timestamp | Show unavailable or stale state |
+| Journal → persistence | Valid restored records and exclusive writer | Stop new paper orders on storage failure |
+
+## Storage and provider access
 
 Saved experiments and paper journals are browser-local. The local paper journal validates records on restore and uses an exclusive writer; storage failure halts new paper orders. The public crypto reference basket is separate from prediction-contract accounting. Server policy controls whether venue data is available in a given environment. Private source connections remain outside this showcase.
 
 Source landmarks reviewed: `src/lib/research/simulation.ts`, `src/lib/live-paper/portfolio.ts`, `src/server/engines/mirofish.ts` and the application README. These are navigation references, not bundled application files.
+
+## Compact workflow reference
+
+```mermaid
+flowchart LR
+  C[Question and experiment controls] --> M[Seeded matched populations]
+  M --> B[Baseline arm]
+  M --> E[Enhanced evidence arm]
+  B --> R[Recorded belief trajectories]
+  E --> R
+  R --> U[Research workspace]
+  P[Public crypto references] --> U
+  P --> J[Separate hypothetical basket]
+  J --> U
+```

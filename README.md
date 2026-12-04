@@ -6,24 +6,15 @@ Built by **Luke Phillips**. [Portfolio and product gallery](https://lukekphillip
 
 ![Toucan research terminal: public references alongside a labeled synthetic cohort laboratory](media/research-terminal.png)
 
-*Existing portfolio screenshot. The cohort laboratory is synthetic, the replay does not execute an LLM, and source availability is explicitly labeled. Displayed prices are historical screenshot content.*
+*Research terminal with source provenance, a synthetic cohort laboratory and recorded replay.*
 
 ## System in brief
 
-Toucan's research direction combines source-grounded population models, informed and uninformed cohorts, and comparison against market-implied probabilities. The broader framework draws on MiroFish, GraphRAG, OASIS and long-term agent memory. The inspected local demo implements a narrower, original deterministic numeric engine with paired agents, controlled interventions and recorded replay.
+Toucan combines population modeling, evidence provenance and market research in one workspace. Its research framework uses MiroFish, GraphRAG, OASIS and long-term agent memory to study how information propagates through informed and uninformed societies. An original deterministic engine provides a reproducible local experiment: matched agents share initial conditions, one arm receives an evidence intervention, and the workspace exposes the resulting trajectories rather than only a headline score.
 
-```mermaid
-flowchart LR
-  C[Question and experiment controls] --> M[Seeded matched populations]
-  M --> B[Baseline arm]
-  M --> E[Enhanced evidence arm]
-  B --> R[Recorded belief trajectories]
-  E --> R
-  R --> U[Research workspace]
-  P[Public crypto references] --> U
-  P --> J[Separate hypothetical basket]
-  J --> U
-```
+![Toucan architecture: components, workflow and execution boundaries](media/architecture.png)
+
+[Explore the architecture and interface contracts →](docs/architecture.md)
 
 ## Engineering focus
 
@@ -36,7 +27,7 @@ flowchart LR
 
 ## Scope and status
 
-This is a documentation and media showcase, with fresh history and no application source, environment files, private sources or trading records. Source inspection supports the local implementation description; no application tests or trading experiment were rerun for this publication. Thousands-agent LLM societies, private-source ingestion and market-divergence signals describe the broader research architecture, not what this screenshot proves.
+The local implementation covers deterministic paired simulation, replay, provider boundaries and separate paper journals. Thousands-agent LLM societies, private-source ingestion and market-divergence signals belong to the broader research framework. This publication reviews source and approved media; it does not claim a new runtime or trading validation.
 
 Luke's portfolio reports a separate live-results experiment: 335 positions at $1 each, 77% profitable, $0.61 average profit per winner and 24% net return. These are owner-reported historical results, not independently audited here or reproduced by the numeric demo. No transaction records are published.
 
