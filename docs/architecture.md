@@ -2,7 +2,7 @@
 
 ## Two layers of the project
 
-The product's research framework asks whether different information sets produce meaningful population divergence. Source material becomes a graph, personas receive differentiated evidence and memory, and simulated interactions generate trajectories for comparison with market probabilities. I use MiroFish and OASIS as the foundation for this broader research framework.
+The product's research framework asks whether different information sets produce meaningful population divergence. Source material becomes a graph, personas receive differentiated evidence and memory, and simulated interactions generate trajectories for comparison with market probabilities. MiroFish and OASIS provide the foundation for this broader research framework.
 
 The local engine, `local-paired@1`, generates matched numeric agents and records each round. The legacy MiroFish adapter is disabled by default.
 
@@ -49,7 +49,6 @@ The same workspace can display a public market observation, but that observation
 ## Storage and provider access
 
 Saved experiments and paper journals are browser-local. The local paper journal validates records on restore and uses an exclusive writer; storage failure halts new paper orders. The public crypto reference basket is separate from prediction-contract accounting. Server policy controls whether venue data is available in a given environment.
-
 
 ## Compact workflow reference
 

@@ -14,6 +14,6 @@ A spot price, a contract probability and a synthetic belief are different quanti
 
 ## Evaluation design
 
-I separate implementation checks from forecasting evaluation. Replay, ledger accounting, access restrictions, discovery bounds and paper lifecycle rules can be tested deterministically. Forecasting needs a different experiment: frozen source cutoffs, held-out contracts, market and non-agent baselines, and explicit fees, latency and liquidity assumptions.
+Implementation checks and forecasting evaluation answer different questions. Replay, ledger accounting, access restrictions, discovery bounds and paper lifecycle rules can be tested deterministically. Forecasting needs a different experiment: frozen source cutoffs, held-out contracts, market and non-agent baselines, and explicit fees, latency and liquidity assumptions.
 
-Synthetic belief divergence is uncalibrated. Paper accounting is useful for studying a hypothesis, but it does not establish executable returns. Those distinctions guide how I interpret the system's output.
+Synthetic belief divergence is uncalibrated. Paper accounting is useful for studying a hypothesis, but it does not establish executable returns. Those distinctions govern interpretation of the output.
