@@ -1,0 +1,17 @@
+{
+  "name": "toucan-research-engineering",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "vitest": "4.1.9",
+    "typescript": "5.9.3",
+    "@types/node": "24.10.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
