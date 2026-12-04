@@ -25,6 +25,10 @@ Toucan combines population modeling, evidence provenance and market research in 
 
 **Stack:** TypeScript, Next.js, React, graph visualization and browser-local persistence; provider adapters and access policy live on the server.
 
+## Code example
+
+[Paired population simulation](examples/README.md) demonstrates seeded matched populations, reproducible trajectories and intervention isolation. The example includes synthetic tests and runs locally without credentials or external services. The full application remains private.
+
 ## Current scope
 
 The local engine implements deterministic paired simulation, replay, provider boundaries and separate paper journals. The larger research framework extends this to LLM societies, private-source ingestion and market-divergence signals; those integrations sit outside the deterministic demo.
