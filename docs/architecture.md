@@ -2,9 +2,9 @@
 
 ## Two layers of the project
 
-The product's research framework asks whether different information sets produce meaningful population divergence. Source material becomes a graph, personas receive differentiated evidence and memory, and simulated interactions generate trajectories for comparison with market probabilities. MiroFish and OASIS supply the upstream inspiration and framework described on Luke's portfolio.
+The product's research framework asks whether different information sets produce meaningful population divergence. Source material becomes a graph, personas receive differentiated evidence and memory, and simulated interactions generate trajectories for comparison with market probabilities. I use MiroFish and OASIS as the foundation for this broader research framework.
 
-The inspected local implementation is intentionally inspectable: `local-paired@1` generates matched numeric agents and records each round. A legacy provider adapter is disabled by default and is not evidence of an active upstream MiroFish service.
+The local engine, `local-paired@1`, generates matched numeric agents and records each round. The legacy MiroFish adapter is disabled by default.
 
 ```mermaid
 flowchart TD
@@ -19,7 +19,7 @@ flowchart TD
   O --> V
 ```
 
-Dashed edges describe the broader research framework. Solid edges describe the inspected demo's separation of responsibilities; observations do not become numeric simulation inputs merely because they appear beside it.
+Dashed edges describe the broader research framework. Solid edges describe the local engine; observations do not become numeric simulation inputs merely because they appear beside it.
 
 ## Components and interfaces
 
@@ -48,9 +48,8 @@ The same workspace can display a public market observation, but that observation
 
 ## Storage and provider access
 
-Saved experiments and paper journals are browser-local. The local paper journal validates records on restore and uses an exclusive writer; storage failure halts new paper orders. The public crypto reference basket is separate from prediction-contract accounting. Server policy controls whether venue data is available in a given environment. Private source connections remain outside this showcase.
+Saved experiments and paper journals are browser-local. The local paper journal validates records on restore and uses an exclusive writer; storage failure halts new paper orders. The public crypto reference basket is separate from prediction-contract accounting. Server policy controls whether venue data is available in a given environment.
 
-Source landmarks reviewed: `src/lib/research/simulation.ts`, `src/lib/live-paper/portfolio.ts`, `src/server/engines/mirofish.ts` and the application README. These are navigation references, not bundled application files.
 
 ## Compact workflow reference
 
